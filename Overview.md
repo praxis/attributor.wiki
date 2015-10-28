@@ -1,5 +1,3 @@
-# Overview
-
 Attributor is a powerful library that allows both the design and utilization of rich *Types*, which can represent data structures of any complexity. The library comes with a large array of basic types already defined, which can be easily composed amongst themselves as well as with other user-defined ones.
 
 The library also has *Attributes*, which can be created for a given name, and can be assigned to a given Type using any of its available options. Combining Types and Attributes, allows the creation of very expressive and complex multi-level structures. These structures can be instantiated or loaded from data values which can be decoded and coerced into the appropriate native types in the process. Instantiated values can also be validated against their Type, and in case of errors a detailed report of the mismatches will be given.
