@@ -6,11 +6,11 @@ Automatic examples of any defined types and attributes can be generated without 
 
 Any defined type can generate its own schema in JSON format, ready for machine consumption. For example, to prepare documentation for describing what structure a given type allows.
 
-# Basic Concepts
+## Basic Concepts
 
 Here are some more details describing each of the two basic concepts within Attributor: Types and Attributes
 
-## A Type
+### A Type
 
 An Attributor "Type" is a ruby Class. In many ways, Types include all of the basic functionality of any Ruby type, but they also pack much more:
 * They can be instantiated. For example, one can do `MyType.new` and then set its attributes, or by simply loading all its attributes from a given existing value (`MyType.load(value)`)
@@ -22,7 +22,7 @@ An Attributor "Type" is a ruby Class. In many ways, Types include all of the bas
 * Types can support coercion of the loaded values to their native types. For example, the `Integer` type can load both a `"1"` or a `0` values. The `Boolean` type can understand and coerece even more variations of incoming values such as `false, 'false', 'FALSE', '0', 0, 'f', 'F'` for the false value.
 * Any type can generate a JSON document describing its definition. The JSON document is similar in concept to "json-schema", but not quite compatible. (It is on the roadmap to see if it is possible to output pure json-schema, although not clear it is, as there are some powerful things in Attributor types that might not be describable in json-schema)
 
-## An Attribute
+### An Attribute
 
 An Attributor `attribute` can be thought of a named variable that is defined to be of a given (Attributor) Type. For example, I can define an attribute named "email" which is of type `String` with a given regular expression. `attribute :email, String, regexp: /\w+@\w+.com/`:
 * Attributes can be defined against unmodified existing types (i.e. of type Integer), or applying given options to it (i.e., a String with a regexp like the case above).
