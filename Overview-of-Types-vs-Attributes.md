@@ -1,16 +1,12 @@
-Attributor is a powerful library that allows both the design and utilization of rich *Types*, which can represent data structures of any complexity. The library comes with a large array of basic types already defined, which can be easily composed amongst themselves as well as with other user-defined ones.
+The main primitives of the library are *types* and *Attributes*.
 
-The library also has *Attributes*, which can be created for a given name, and can be assigned to a given Type using any of its available options. Combining Types and Attributes, allows the creation of very expressive and complex multi-level structures. These structures can be instantiated or loaded from data values which can be decoded and coerced into the appropriate native types in the process. Instantiated values can also be validated against their Type, and in case of errors a detailed report of the mismatches will be given.
+A *type* represents a data structure of any complexity, represented by a Ruby class. An *attribute* is represented by an instance of the `Attribute` class that is associated to given *type* through some type-specific options, as well as attribute properties such as `required:`, `description:`, `default:`... For example: I can have an attribute named `grade` that is of type `Integer`, that it is required, and is bound to the `min: 0` and `max: 10` options for its values.
 
-Automatic examples of any defined types and attributes can be generated without any further human intervention. Obviously it is possible to hardcode the available examples if the automatic choice does not suit you.
+ Combining Types and Attributes, allows the creation of very expressive and complex multi-level structures. For example, a `Struct/Hash` types allow you to define named sub-attributes that are bound to certain existence or defaults requirements, and that are bound to other (potentially multi-nested) Attributor types.
 
-Any defined type can generate its own schema in JSON format, ready for machine consumption. For example, to prepare documentation for describing what structure a given type allows.
+Let's take a look at some more specifics.
 
-## Basic Concepts
-
-Here are some more details describing each of the two basic concepts within Attributor: Types and Attributes
-
-### A Type
+## A Type
 
 An Attributor "Type" is a ruby Class. In many ways, Types include all of the basic functionality of any Ruby type, but they also pack much more:
 * They can be instantiated. For example, one can do `MyType.new` and then set its attributes, or by simply loading all its attributes from a given existing value (`MyType.load(value)`)
@@ -22,7 +18,7 @@ An Attributor "Type" is a ruby Class. In many ways, Types include all of the bas
 * Types can support coercion of the loaded values to their native types. For example, the `Integer` type can load both a `"1"` or a `0` values. The `Boolean` type can understand and coerece even more variations of incoming values such as `false, 'false', 'FALSE', '0', 0, 'f', 'F'` for the false value.
 * Any type can generate a JSON document describing its definition. The JSON document is similar in concept to "json-schema", but not quite compatible. (It is on the roadmap to see if it is possible to output pure json-schema, although not clear it is, as there are some powerful things in Attributor types that might not be describable in json-schema)
 
-### An Attribute
+## An Attribute
 
 An Attributor `attribute` can be thought of a named variable that is defined to be of a given (Attributor) Type. For example, I can define an attribute named "email" which is of type `String` with a given regular expression. `attribute :email, String, regexp: /\w+@\w+.com/`:
 * Attributes can be defined against unmodified existing types (i.e. of type Integer), or applying given options to it (i.e., a String with a regexp like the case above).
