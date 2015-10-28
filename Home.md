@@ -39,6 +39,7 @@ class Blog < Attributor::Struct
 
 * [Attributes vs. Types](./Overview)
 * Getting Started
+* Creating your own types
 * Reference Guide:
   * Attribute
   * Primitive Types: Simple, terminal types provided by the library.
