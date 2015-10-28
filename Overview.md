@@ -31,3 +31,4 @@ An Attributor `attribute` can be thought of a named variable that is defined to 
 * Attribute can be required (or conditionally) required. Validation of an type containing a required attribute will fail if not provided. 
 * Attributes can have defaults. Non-required attributes will acquire these default value if none is passed.
 * Attributes can have a restricted set of valid values, which will always be checked against during validation. Example values for an attribute will always generated according the valid values when specified.
+* Attributes can also have a `:description` associated with them as well as contain any opaque set of data under the `:custom_data` option.
