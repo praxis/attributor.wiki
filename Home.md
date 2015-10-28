@@ -25,10 +25,10 @@ class Blog < Attributor::Struct
       attribute :updated_at, DateTime
     end
 
-    attribute :tags, Attributor::Collection.of(String),
+    attribute :tags, Collection.of(String),
       description: 'Array of tags'
 
-    attribute :recent_posts, Praxis::Collection.of(Post),
+    attribute :recent_posts, Collection.of(Post),
       description: 'Array of recent related Post resources'
     attribute :owner, User,
       description: 'Related User resource'
