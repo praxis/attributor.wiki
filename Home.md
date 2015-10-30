@@ -39,6 +39,16 @@ class Blog < Attributor::Struct
 
 * [Attributes vs. Types](./Overview)
 * Getting Started
+* Using the main Features
+  * Defining attributes and types
+  * Instantiating and loading data
+  * Validating data
+  * Dumping data
+  * Generating examples
+  * Describing schemas
+  * Other
+    * id and family
+    * anonymous_type
 * Creating your own types
 * Reference Guide:
   * Attribute
