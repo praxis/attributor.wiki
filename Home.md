@@ -37,7 +37,7 @@ class Blog < Attributor::Struct
 
 ## Further details and type reference
 
-* [Attributes vs. Types](./Overview)
+* [Attributes vs. Types](./Overview-of-Types-vs-Attributes)
 * Getting Started
 * Using the main Features
   * Defining attributes and types
