@@ -74,3 +74,4 @@ class Blog < Attributor::Struct
     * CSV
     * Ids
     * Regexp
+    * FieldSelector
