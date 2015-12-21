@@ -34,6 +34,9 @@ class Blog < Attributor::Struct
       description: 'Related User resource'
   end
 ```
+You can also watch a few hands-on screencasts in the following youtube channel:
+
+[![Hands on screencasts](http://i.imgur.com/iw9uhtt.png)](https://www.youtube.com/watch?v=UBC0_LIbmc8&list=PLzfnhdN42TxYMM3gIZ8yhcupI7rghetgt)
 
 ## Further details and type reference
 
@@ -75,6 +78,3 @@ class Blog < Attributor::Struct
     * Ids
     * Regexp
     * FieldSelector
-
-
-[![Hands on screencasts](http://i.imgur.com/xUGKPFu.png)](https://www.youtube.com/watch?v=UBC0_LIbmc8&list=PLzfnhdN42TxYMM3gIZ8yhcupI7rghetgt)
