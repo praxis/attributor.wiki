@@ -76,4 +76,5 @@ class Blog < Attributor::Struct
     * Regexp
     * FieldSelector
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PLzfnhdN42TxYMM3gIZ8yhcupI7rghetgt" frameborder="0" allowfullscreen></iframe>
+
+[![Hands on screencasts](http://i.imgur.com/xUGKPFu.png)](https://www.youtube.com/watch?v=UBC0_LIbmc8&list=PLzfnhdN42TxYMM3gIZ8yhcupI7rghetgt)
