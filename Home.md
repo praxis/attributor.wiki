@@ -75,3 +75,5 @@ class Blog < Attributor::Struct
     * Ids
     * Regexp
     * FieldSelector
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PLzfnhdN42TxYMM3gIZ8yhcupI7rghetgt" frameborder="0" allowfullscreen></iframe>
